@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: beige;
+}
+
+.mainContainer {
+    gap: 20px;
+   width: 1110px;
+   height: 572px;
+   display: grid;
+   grid-template-areas: "one one two three"
+   "one one two three"
+   "four five five three"
+   "four five five three";
+   grid-template-columns: repeat(4, 1fr);
+   grid-template-rows:repeat(4, 1fr) ;
+ 
+
+}
+.profileContainer1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 0px 25px 25px 25px;
+    
+grid-area: one;
+background-color: #733FC8;
+border-radius: 8px;
+}
+.profileContainer2  {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+  padding: 0px 25px 25px 25px;
+grid-area: two;
+background-color: #48556A;
+border-radius: 8px;
+} 
+.profileContainer3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 0px 25px 25px 25px;
+    
+grid-area: three;
+background-color: #FFFFFF;
+border-radius: 8px;
+}
+.profileContainer4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 0px 25px 25px 25px;
+grid-area: four;
+background-color: #FFFFFF;
+border-radius: 8px;
+}
+.profileContainer5{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+   padding: 0px 25px 25px 25px;
+grid-area: five;
+background-color: #19202D;
+border-radius: 8px;
+
+}
+.verified {
+    font-size: 11px;
+    color: #FFFFFF;
+    opacity: 50%;
+}
+.picAndText {
+   
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    align-items: center;
+}
+.verifiedWhite {
+    font-size: 11px;
+    color: #48556A;
+    opacity: 50%;
+}
+    .nameWhite {
+        font-size: 13px;
+        color: #FFFFFF;
+
+    }
+    .nameDark {
+        font-size: 13px;
+        color: #48556A;
+    }
+    .textLower {
+        font-size: 13px;
+        color: #CFCFCF;
+        font-weight: 500;
+        opacity: 70%;
+
+        }
+
+.textContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+.textUpper {
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+.textUpperDark {
+    font-size: 20px;
+    color: #48556A;
+    font-weight: 600;
+}
+
+.textLowerDark {
+    color: #48556A;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 70%;
+}
